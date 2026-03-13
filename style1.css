@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial;
+}
+
+body{
+    background-color:#ffe6f0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+}
+
+.form-container{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    width:320px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#ff69b4;
+}
+
+.campo{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:15px;
+}
+
+label{
+    margin-bottom:5px;
+    color:#d63384;
+    font-weight:bold;
+}
+
+input, select{
+    padding:8px;
+    border-radius:8px;
+    border:1px solid #ffc0cb;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#ff99cc;
+    border:none;
+    border-radius:10px;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff66b2;
+}
+
+#cards{
+    margin-top:30px;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.cards div{
+    background:white;
+    padding:15px;
+    border-radius:15px;
+    width:200px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+    border:2px solid #ffc0cb;
+}
+
+#cards h2{
+    color:#ff69b4;
+    margin-bottom:10px;
+}
+
+#cards p{
+    color:#555;
+}

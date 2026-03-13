@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial;
+}
+
+body{
+    background: #f3e8ff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:40px;
+}
+
+.form-containers{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    width:350px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    border-top:6px solid #a855f7;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#7e22ce;
+}
+
+.campo{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:15px;
+}
+
+label{
+    margin-bottom:5px;
+    font-weight:bold;
+    color:#6b21a8;
+}
+
+input, select{
+    padding:8px;
+    border-radius:6px;
+    border:1px #d8b4fe;
+    outline:none;
+}
+
+input:focus{
+    border-color:#a855f7;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#a855f7;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#9333ea;
+}
+
+.card-hotel {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    height: 100%; 
+}
+
+#cards {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    width: 50%;
+    align-items: start;
+}
+#cards > div {
+    background: white ; 
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #a855f7;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    min-height: 300px;
+}
+
+#cards > div div {
+    background: #f9f4ff;
+    border: 1px solid #e9d5ff;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+#cards > div div p {
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+#cards button {
+    margin-top: 15px;
+    
+}
